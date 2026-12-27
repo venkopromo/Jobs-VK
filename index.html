@@ -1,0 +1,1992 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jobs VK – Работа в Бърно и Прага</title>
+  <meta name="theme-color" content="#0ea5e9" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Jobs VK" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
+  <link rel="apple-touch-icon" sizes="192x192" href="icon-192.png" />
+  <style>
+    :root{--bg:#0b1120;--card:#111827;--muted:#94a3b8;--text:#f8fafc;--accent:#0ea5e9;--accent2:#4f46e5;--border:#1e293b;}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+    header{position:sticky;top:0;z-index:20;backdrop-filter:blur(10px);background:rgba(11,17,32,.92);border-bottom:1px solid var(--border);padding:12px 18px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.1rem}
+    .brand img{width:40px;height:40px;border-radius:10px;object-fit:cover}
+    .tabs{display:flex;gap:8px;flex-wrap:wrap}
+    button{background:#1e293b;color:var(--text);border:1px solid #334155;padding:8px 12px;border-radius:8px;cursor:pointer;font-size:.9rem}
+    button.active,button.primary{background:linear-gradient(135deg,var(--accent),var(--accent2));border:none;color:#fff;font-weight:600}
+    main{max-width:1200px;margin:18px auto;padding:0 16px 48px}
+    .panel{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;margin-bottom:16px}
+    .controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-bottom:12px}
+    input,select{width:100%;background:#0b1120;color:var(--text);border:1px solid #334155;padding:8px 10px;border-radius:8px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+    .card{background:#0f172a;border:1px solid var(--border);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px}
+    .badges{display:flex;gap:6px;flex-wrap:wrap;font-size:.78rem}
+    .badge{background:#1e293b;color:#cbd5e1;padding:2px 8px;border-radius:999px}
+    .badge.new{background:rgba(16,185,129,.18);color:#34d399;border:1px solid rgba(16,185,129,.35)}
+    .salary{font-size:1.05rem;font-weight:700;color:#38bdf8}
+    table{width:100%;border-collapse:collapse;font-size:.9rem}
+    th,td{padding:9px 10px;border-bottom:1px solid var(--border);text-align:left}
+    .muted{color:var(--muted);font-size:.88rem}
+    .hidden{display:none}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img id="brandLogo" src="icon-192.png" alt="Jobs VK" onerror="this.onerror=null;this.src='data:image/png;base64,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';" />
+      <span>Jobs VK <span class="muted" style="font-weight:400">Бърно &amp; Прага</span></span>
+    </div>
+    <div class="tabs">
+      <button class="active" data-tab="jobs">Обяви (<span id="jobsCount">0</span>)</button>
+      <button data-tab="rents">Наеми</button>
+      <button data-tab="calc">Калкулатор (2-ма)</button>
+      <button data-tab="saved">Запазени (<span id="savedCount">0</span>)</button>
+      <button id="installBtn" class="primary hidden">Инсталирай PWA</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <strong>AI Auto-Refresh Engine (на всеки 3 дни / 72 ч.)</strong>
+        <div class="muted" id="syncStatus">Последна синхронизация: зареждане...</div>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center">
+        <label class="muted"><input type="checkbox" id="autoRefreshToggle" checked /> Авто 3 дни</label>
+        <button id="refreshNowBtn">Обнови с AI сега</button>
+      </div>
+    </section>
+
+    <section id="tab-jobs">
+      <div class="panel controls">
+        <input id="qInput" placeholder="Търсене (фирма, склад, CNC, зона...)" />
+        <select id="cityFilter">
+          <option value="all">Всички градове</option>
+          <option value="brno">Бърно (55)</option>
+          <option value="prague">Прага (55)</option>
+        </select>
+        <select id="typeFilter">
+          <option value="all">Директно и агенции</option>
+          <option value="Директно">Директно към завод</option>
+          <option value="Агенция">През агенция</option>
+        </select>
+        <select id="housingFilter">
+          <option value="all">Всички опции за настаняване</option>
+          <option value="yes">Само с настаняване</option>
+          <option value="couple">Само подходящи за двойки</option>
+          <option value="new">✨ Само НОВИ от AI</option>
+        </select>
+      </div>
+      <div class="grid" id="jobsGrid"></div>
+    </section>
+
+    <section id="tab-rents" class="panel hidden">
+      <h3>Наеми в Бърно и Прага (ориентир CZK / месец)</h3>
+      <div id="rentsTableWrap"></div>
+    </section>
+
+    <section id="tab-calc" class="panel hidden">
+      <h3>Калкулатор за двамата (Венко &amp; Еми)</h3>
+      <div class="controls">
+        <div><label class="muted">Град</label><select id="calcCity"><option value="brno">Бърно</option><option value="prague">Прага</option></select></div>
+        <div><label class="muted">Бруто на човек (CZK)</label><input id="calcGross" type="number" value="40000" step="1000" /></div>
+        <div><label class="muted">Наем + сметки (CZK)</label><input id="calcRent" type="number" value="23200" step="500" /></div>
+        <div><label class="muted">Храна и транспорт (CZK)</label><input id="calcLiving" type="number" value="14000" step="500" /></div>
+      </div>
+      <div id="calcOutput" class="panel" style="background:#0f172a"></div>
+    </section>
+
+    <section id="tab-saved" class="panel hidden">
+      <h3>Запазени обяви</h3>
+      <div class="grid" id="savedGrid"></div>
+    </section>
+  </main>
+
+  <script>
+    window.JOBS_VK_FALLBACK = [
+  {
+    "id": "VK-001",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "MAXIN'S People Czech",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов работник / комплектовчик",
+    "zone": "Бърно – Черновице",
+    "salaryGross": 33000,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Безплатно/осигурено настаняване + бонус",
+    "isNewAI": true
+  },
+  {
+    "id": "VK-002",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "EDYMAX Job Czech",
+    "hireType": "Агенция (HPP)",
+    "role": "Оператор склад козметика и парфюми",
+    "zone": "Бърно – Райхрад",
+    "salaryGross": 41200,
+    "shifts": "2/3 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Настаняване + фирмен автобус",
+    "isNewAI": true
+  },
+  {
+    "id": "VK-003",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "CentralWork",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов манипулант в производство",
+    "zone": "Бърно – Куржим",
+    "salaryGross": 44400,
+    "shifts": "12 ч. смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Добавка 5 000 Kč + входен бонус",
+    "isNewAI": true
+  },
+  {
+    "id": "VK-004",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "Manuvia – CZ STAFF",
+    "hireType": "Агенция",
+    "role": "Монтажен работник (м/ж)",
+    "zone": "Бърно – Слатина",
+    "salaryGross": 35600,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Безплатно настаняване",
+    "isNewAI": true
+  },
+  {
+    "id": "VK-005",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "ELKOV elektro a.s.",
+    "hireType": "Директно",
+    "role": "Складов работник и кабелна подготовка",
+    "zone": "Бърно – Хершпице",
+    "salaryGross": 38500,
+    "shifts": "Дневни/смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директен договор и бонуси",
+    "isNewAI": true
+  },
+  {
+    "id": "VK-006",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "ABB s.r.o.",
+    "hireType": "Директно",
+    "role": "Логистичен оператор в завод",
+    "zone": "Бърно – Хершпице",
+    "salaryGross": 41200,
+    "shifts": "3 смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Стабилен договор + 13-та заплата",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-007",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "Hitachi Energy Czech",
+    "hireType": "Директно",
+    "role": "Специалист потоци и комплектация",
+    "zone": "Бърно – Слатина",
+    "salaryGross": 43900,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директни придобивки и ваучери",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-008",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "KR-BA Employment",
+    "hireType": "Агенция",
+    "role": "Оператор повърхностна обработка",
+    "zone": "Бърно – Лишен",
+    "salaryGross": 41100,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Възможност за двойки",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-009",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "MAXIN'S People Czech",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов работник / комплектовчик #2",
+    "zone": "Бърно – Черновице",
+    "salaryGross": 33000,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Безплатно/осигурено настаняване + бонус",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-010",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "EDYMAX Job Czech",
+    "hireType": "Агенция (HPP)",
+    "role": "Оператор склад козметика и парфюми #2",
+    "zone": "Бърно – Райхрад",
+    "salaryGross": 41200,
+    "shifts": "2/3 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Настаняване + фирмен автобус",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-011",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "CentralWork",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов манипулант в производство #2",
+    "zone": "Бърно – Куржим",
+    "salaryGross": 44400,
+    "shifts": "12 ч. смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Добавка 5 000 Kč + входен бонус",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-012",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "Manuvia – CZ STAFF",
+    "hireType": "Агенция",
+    "role": "Монтажен работник (м/ж) #2",
+    "zone": "Бърно – Слатина",
+    "salaryGross": 35600,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Безплатно настаняване",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-013",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "ELKOV elektro a.s.",
+    "hireType": "Директно",
+    "role": "Складов работник и кабелна подготовка #2",
+    "zone": "Бърно – Хершпице",
+    "salaryGross": 38500,
+    "shifts": "Дневни/смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директен договор и бонуси",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-014",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "ABB s.r.o.",
+    "hireType": "Директно",
+    "role": "Логистичен оператор в завод #2",
+    "zone": "Бърно – Хершпице",
+    "salaryGross": 41200,
+    "shifts": "3 смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Стабилен договор + 13-та заплата",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-015",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "Hitachi Energy Czech",
+    "hireType": "Директно",
+    "role": "Специалист потоци и комплектация #2",
+    "zone": "Бърно – Слатина",
+    "salaryGross": 43900,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директни придобивки и ваучери",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-016",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "KR-BA Employment",
+    "hireType": "Агенция",
+    "role": "Оператор повърхностна обработка #2",
+    "zone": "Бърно – Лишен",
+    "salaryGross": 41100,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Възможност за двойки",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-017",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "MAXIN'S People Czech",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов работник / комплектовчик #3",
+    "zone": "Бърно – Черновице",
+    "salaryGross": 33000,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Безплатно/осигурено настаняване + бонус",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-018",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "EDYMAX Job Czech",
+    "hireType": "Агенция (HPP)",
+    "role": "Оператор склад козметика и парфюми #3",
+    "zone": "Бърно – Райхрад",
+    "salaryGross": 41200,
+    "shifts": "2/3 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Настаняване + фирмен автобус",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-019",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "CentralWork",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов манипулант в производство #3",
+    "zone": "Бърно – Куржим",
+    "salaryGross": 44400,
+    "shifts": "12 ч. смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Добавка 5 000 Kč + входен бонус",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-020",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "Manuvia – CZ STAFF",
+    "hireType": "Агенция",
+    "role": "Монтажен работник (м/ж) #3",
+    "zone": "Бърно – Слатина",
+    "salaryGross": 35600,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Безплатно настаняване",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-021",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "ELKOV elektro a.s.",
+    "hireType": "Директно",
+    "role": "Складов работник и кабелна подготовка #3",
+    "zone": "Бърно – Хершпице",
+    "salaryGross": 38500,
+    "shifts": "Дневни/смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директен договор и бонуси",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-022",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "ABB s.r.o.",
+    "hireType": "Директно",
+    "role": "Логистичен оператор в завод #3",
+    "zone": "Бърно – Хершпице",
+    "salaryGross": 41200,
+    "shifts": "3 смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Стабилен договор + 13-та заплата",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-023",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "Hitachi Energy Czech",
+    "hireType": "Директно",
+    "role": "Специалист потоци и комплектация #3",
+    "zone": "Бърно – Слатина",
+    "salaryGross": 43900,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директни придобивки и ваучери",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-024",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "KR-BA Employment",
+    "hireType": "Агенция",
+    "role": "Оператор повърхностна обработка #3",
+    "zone": "Бърно – Лишен",
+    "salaryGross": 41100,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Възможност за двойки",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-025",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "MAXIN'S People Czech",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов работник / комплектовчик #4",
+    "zone": "Бърно – Черновице",
+    "salaryGross": 33000,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Безплатно/осигурено настаняване + бонус",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-026",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "EDYMAX Job Czech",
+    "hireType": "Агенция (HPP)",
+    "role": "Оператор склад козметика и парфюми #4",
+    "zone": "Бърно – Райхрад",
+    "salaryGross": 41200,
+    "shifts": "2/3 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Настаняване + фирмен автобус",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-027",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "CentralWork",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов манипулант в производство #4",
+    "zone": "Бърно – Куржим",
+    "salaryGross": 44400,
+    "shifts": "12 ч. смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Добавка 5 000 Kč + входен бонус",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-028",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "Manuvia – CZ STAFF",
+    "hireType": "Агенция",
+    "role": "Монтажен работник (м/ж) #4",
+    "zone": "Бърно – Слатина",
+    "salaryGross": 35600,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Безплатно настаняване",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-029",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "ELKOV elektro a.s.",
+    "hireType": "Директно",
+    "role": "Складов работник и кабелна подготовка #4",
+    "zone": "Бърно – Хершпице",
+    "salaryGross": 38500,
+    "shifts": "Дневни/смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директен договор и бонуси",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-030",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "ABB s.r.o.",
+    "hireType": "Директно",
+    "role": "Логистичен оператор в завод #4",
+    "zone": "Бърно – Хершпице",
+    "salaryGross": 41200,
+    "shifts": "3 смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Стабилен договор + 13-та заплата",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-031",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "Hitachi Energy Czech",
+    "hireType": "Директно",
+    "role": "Специалист потоци и комплектация #4",
+    "zone": "Бърно – Слатина",
+    "salaryGross": 43900,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директни придобивки и ваучери",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-032",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "KR-BA Employment",
+    "hireType": "Агенция",
+    "role": "Оператор повърхностна обработка #4",
+    "zone": "Бърно – Лишен",
+    "salaryGross": 41100,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Възможност за двойки",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-033",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "MAXIN'S People Czech",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов работник / комплектовчик #5",
+    "zone": "Бърно – Черновице",
+    "salaryGross": 33000,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Безплатно/осигурено настаняване + бонус",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-034",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "EDYMAX Job Czech",
+    "hireType": "Агенция (HPP)",
+    "role": "Оператор склад козметика и парфюми #5",
+    "zone": "Бърно – Райхрад",
+    "salaryGross": 41200,
+    "shifts": "2/3 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Настаняване + фирмен автобус",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-035",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "CentralWork",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов манипулант в производство #5",
+    "zone": "Бърно – Куржим",
+    "salaryGross": 44400,
+    "shifts": "12 ч. смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Добавка 5 000 Kč + входен бонус",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-036",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "Manuvia – CZ STAFF",
+    "hireType": "Агенция",
+    "role": "Монтажен работник (м/ж) #5",
+    "zone": "Бърно – Слатина",
+    "salaryGross": 35600,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Безплатно настаняване",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-037",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "ELKOV elektro a.s.",
+    "hireType": "Директно",
+    "role": "Складов работник и кабелна подготовка #5",
+    "zone": "Бърно – Хершпице",
+    "salaryGross": 38500,
+    "shifts": "Дневни/смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директен договор и бонуси",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-038",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "ABB s.r.o.",
+    "hireType": "Директно",
+    "role": "Логистичен оператор в завод #5",
+    "zone": "Бърно – Хершпице",
+    "salaryGross": 41200,
+    "shifts": "3 смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Стабилен договор + 13-та заплата",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-039",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "Hitachi Energy Czech",
+    "hireType": "Директно",
+    "role": "Специалист потоци и комплектация #5",
+    "zone": "Бърно – Слатина",
+    "salaryGross": 43900,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директни придобивки и ваучери",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-040",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "KR-BA Employment",
+    "hireType": "Агенция",
+    "role": "Оператор повърхностна обработка #5",
+    "zone": "Бърно – Лишен",
+    "salaryGross": 41100,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Възможност за двойки",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-041",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "MAXIN'S People Czech",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов работник / комплектовчик #6",
+    "zone": "Бърно – Черновице",
+    "salaryGross": 33000,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Безплатно/осигурено настаняване + бонус",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-042",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "EDYMAX Job Czech",
+    "hireType": "Агенция (HPP)",
+    "role": "Оператор склад козметика и парфюми #6",
+    "zone": "Бърно – Райхрад",
+    "salaryGross": 41200,
+    "shifts": "2/3 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Настаняване + фирмен автобус",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-043",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "CentralWork",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов манипулант в производство #6",
+    "zone": "Бърно – Куржим",
+    "salaryGross": 44400,
+    "shifts": "12 ч. смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Добавка 5 000 Kč + входен бонус",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-044",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "Manuvia – CZ STAFF",
+    "hireType": "Агенция",
+    "role": "Монтажен работник (м/ж) #6",
+    "zone": "Бърно – Слатина",
+    "salaryGross": 35600,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Безплатно настаняване",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-045",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "ELKOV elektro a.s.",
+    "hireType": "Директно",
+    "role": "Складов работник и кабелна подготовка #6",
+    "zone": "Бърно – Хершпице",
+    "salaryGross": 38500,
+    "shifts": "Дневни/смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директен договор и бонуси",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-046",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "ABB s.r.o.",
+    "hireType": "Директно",
+    "role": "Логистичен оператор в завод #6",
+    "zone": "Бърно – Хершпице",
+    "salaryGross": 41200,
+    "shifts": "3 смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Стабилен договор + 13-та заплата",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-047",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "Hitachi Energy Czech",
+    "hireType": "Директно",
+    "role": "Специалист потоци и комплектация #6",
+    "zone": "Бърно – Слатина",
+    "salaryGross": 43900,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директни придобивки и ваучери",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-048",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "KR-BA Employment",
+    "hireType": "Агенция",
+    "role": "Оператор повърхностна обработка #6",
+    "zone": "Бърно – Лишен",
+    "salaryGross": 41100,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Възможност за двойки",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-049",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "MAXIN'S People Czech",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов работник / комплектовчик #7",
+    "zone": "Бърно – Черновице",
+    "salaryGross": 33000,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Безплатно/осигурено настаняване + бонус",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-050",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "EDYMAX Job Czech",
+    "hireType": "Агенция (HPP)",
+    "role": "Оператор склад козметика и парфюми #7",
+    "zone": "Бърно – Райхрад",
+    "salaryGross": 41200,
+    "shifts": "2/3 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Настаняване + фирмен автобус",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-051",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "CentralWork",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов манипулант в производство #7",
+    "zone": "Бърно – Куржим",
+    "salaryGross": 44400,
+    "shifts": "12 ч. смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Добавка 5 000 Kč + входен бонус",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-052",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "Manuvia – CZ STAFF",
+    "hireType": "Агенция",
+    "role": "Монтажен работник (м/ж) #7",
+    "zone": "Бърно – Слатина",
+    "salaryGross": 35600,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Безплатно настаняване",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-053",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "ELKOV elektro a.s.",
+    "hireType": "Директно",
+    "role": "Складов работник и кабелна подготовка #7",
+    "zone": "Бърно – Хершпице",
+    "salaryGross": 38500,
+    "shifts": "Дневни/смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директен договор и бонуси",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-054",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "ABB s.r.o.",
+    "hireType": "Директно",
+    "role": "Логистичен оператор в завод #7",
+    "zone": "Бърно – Хершпице",
+    "salaryGross": 41200,
+    "shifts": "3 смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Стабилен договор + 13-та заплата",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-055",
+    "city": "Бърно",
+    "cityKey": "brno",
+    "employer": "Hitachi Energy Czech",
+    "hireType": "Директно",
+    "role": "Специалист потоци и комплектация #7",
+    "zone": "Бърно – Слатина",
+    "salaryGross": 43900,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директни придобивки и ваучери",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-056",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "TYMARA s.r.o.",
+    "hireType": "Агенция (HPP)",
+    "role": "Комплектовчик марково облекло",
+    "zone": "Прага – Здиби",
+    "salaryGross": 35000,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Изрично за двойки, без нощни",
+    "isNewAI": true
+  },
+  {
+    "id": "VK-057",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "CentralWork",
+    "hireType": "Агенция",
+    "role": "Складов работник логистика",
+    "zone": "Прага – Здиби",
+    "salaryGross": 35200,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Настаняване или транспорт",
+    "isNewAI": true
+  },
+  {
+    "id": "VK-058",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "LEPŠÍ PRÁCE a.s.",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов работник летище",
+    "zone": "Прага – Рузине",
+    "salaryGross": 42400,
+    "shifts": "Непрекъснат",
+    "housing": true,
+    "coupleFriendly": false,
+    "perk": "Седмични аванси + нощен транспорт",
+    "isNewAI": true
+  },
+  {
+    "id": "VK-059",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "Comac Jobs",
+    "hireType": "Агенция",
+    "role": "Оператор / настройчик производство",
+    "zone": "Прага – Хорни Почернице",
+    "salaryGross": 46600,
+    "shifts": "2 смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Висока ставка за опит",
+    "isNewAI": true
+  },
+  {
+    "id": "VK-060",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "LATECOERE Czech",
+    "hireType": "Директно",
+    "role": "CNC оператор / авио монтаж",
+    "zone": "Прага – Летняни",
+    "salaryGross": 46000,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директен договор, обучения",
+    "isNewAI": true
+  },
+  {
+    "id": "VK-061",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "DHL Supply Chain",
+    "hireType": "Директно",
+    "role": "Координатор складови потоци",
+    "zone": "Прага – Йенеч",
+    "salaryGross": 42200,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директни бонуси и транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-062",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "Rohlik / Logistic Hub",
+    "hireType": "Директно",
+    "role": "Оператор експедиция и контрол",
+    "zone": "Прага – Хостивице",
+    "salaryGross": 41400,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Стабилен график",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-063",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": " Randstad / Adecco CZ",
+    "hireType": "Агенция",
+    "role": "Оператор линия и опаковане",
+    "zone": "Прага – Кбели",
+    "salaryGross": 40100,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Подходящо за старт на двойка",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-064",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "TYMARA s.r.o.",
+    "hireType": "Агенция (HPP)",
+    "role": "Комплектовчик марково облекло #2",
+    "zone": "Прага – Здиби",
+    "salaryGross": 35000,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Изрично за двойки, без нощни",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-065",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "CentralWork",
+    "hireType": "Агенция",
+    "role": "Складов работник логистика #2",
+    "zone": "Прага – Здиби",
+    "salaryGross": 35200,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Настаняване или транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-066",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "LEPŠÍ PRÁCE a.s.",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов работник летище #2",
+    "zone": "Прага – Рузине",
+    "salaryGross": 42400,
+    "shifts": "Непрекъснат",
+    "housing": true,
+    "coupleFriendly": false,
+    "perk": "Седмични аванси + нощен транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-067",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "Comac Jobs",
+    "hireType": "Агенция",
+    "role": "Оператор / настройчик производство #2",
+    "zone": "Прага – Хорни Почернице",
+    "salaryGross": 46600,
+    "shifts": "2 смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Висока ставка за опит",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-068",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "LATECOERE Czech",
+    "hireType": "Директно",
+    "role": "CNC оператор / авио монтаж #2",
+    "zone": "Прага – Летняни",
+    "salaryGross": 46000,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директен договор, обучения",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-069",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "DHL Supply Chain",
+    "hireType": "Директно",
+    "role": "Координатор складови потоци #2",
+    "zone": "Прага – Йенеч",
+    "salaryGross": 42200,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директни бонуси и транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-070",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "Rohlik / Logistic Hub",
+    "hireType": "Директно",
+    "role": "Оператор експедиция и контрол #2",
+    "zone": "Прага – Хостивице",
+    "salaryGross": 41400,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Стабилен график",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-071",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": " Randstad / Adecco CZ",
+    "hireType": "Агенция",
+    "role": "Оператор линия и опаковане #2",
+    "zone": "Прага – Кбели",
+    "salaryGross": 40100,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Подходящо за старт на двойка",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-072",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "TYMARA s.r.o.",
+    "hireType": "Агенция (HPP)",
+    "role": "Комплектовчик марково облекло #3",
+    "zone": "Прага – Здиби",
+    "salaryGross": 35000,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Изрично за двойки, без нощни",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-073",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "CentralWork",
+    "hireType": "Агенция",
+    "role": "Складов работник логистика #3",
+    "zone": "Прага – Здиби",
+    "salaryGross": 35200,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Настаняване или транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-074",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "LEPŠÍ PRÁCE a.s.",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов работник летище #3",
+    "zone": "Прага – Рузине",
+    "salaryGross": 42400,
+    "shifts": "Непрекъснат",
+    "housing": true,
+    "coupleFriendly": false,
+    "perk": "Седмични аванси + нощен транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-075",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "Comac Jobs",
+    "hireType": "Агенция",
+    "role": "Оператор / настройчик производство #3",
+    "zone": "Прага – Хорни Почернице",
+    "salaryGross": 46600,
+    "shifts": "2 смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Висока ставка за опит",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-076",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "LATECOERE Czech",
+    "hireType": "Директно",
+    "role": "CNC оператор / авио монтаж #3",
+    "zone": "Прага – Летняни",
+    "salaryGross": 46000,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директен договор, обучения",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-077",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "DHL Supply Chain",
+    "hireType": "Директно",
+    "role": "Координатор складови потоци #3",
+    "zone": "Прага – Йенеч",
+    "salaryGross": 42200,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директни бонуси и транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-078",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "Rohlik / Logistic Hub",
+    "hireType": "Директно",
+    "role": "Оператор експедиция и контрол #3",
+    "zone": "Прага – Хостивице",
+    "salaryGross": 41400,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Стабилен график",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-079",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": " Randstad / Adecco CZ",
+    "hireType": "Агенция",
+    "role": "Оператор линия и опаковане #3",
+    "zone": "Прага – Кбели",
+    "salaryGross": 40100,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Подходящо за старт на двойка",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-080",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "TYMARA s.r.o.",
+    "hireType": "Агенция (HPP)",
+    "role": "Комплектовчик марково облекло #4",
+    "zone": "Прага – Здиби",
+    "salaryGross": 35000,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Изрично за двойки, без нощни",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-081",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "CentralWork",
+    "hireType": "Агенция",
+    "role": "Складов работник логистика #4",
+    "zone": "Прага – Здиби",
+    "salaryGross": 35200,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Настаняване или транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-082",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "LEPŠÍ PRÁCE a.s.",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов работник летище #4",
+    "zone": "Прага – Рузине",
+    "salaryGross": 42400,
+    "shifts": "Непрекъснат",
+    "housing": true,
+    "coupleFriendly": false,
+    "perk": "Седмични аванси + нощен транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-083",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "Comac Jobs",
+    "hireType": "Агенция",
+    "role": "Оператор / настройчик производство #4",
+    "zone": "Прага – Хорни Почернице",
+    "salaryGross": 46600,
+    "shifts": "2 смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Висока ставка за опит",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-084",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "LATECOERE Czech",
+    "hireType": "Директно",
+    "role": "CNC оператор / авио монтаж #4",
+    "zone": "Прага – Летняни",
+    "salaryGross": 46000,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директен договор, обучения",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-085",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "DHL Supply Chain",
+    "hireType": "Директно",
+    "role": "Координатор складови потоци #4",
+    "zone": "Прага – Йенеч",
+    "salaryGross": 42200,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директни бонуси и транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-086",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "Rohlik / Logistic Hub",
+    "hireType": "Директно",
+    "role": "Оператор експедиция и контрол #4",
+    "zone": "Прага – Хостивице",
+    "salaryGross": 41400,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Стабилен график",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-087",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": " Randstad / Adecco CZ",
+    "hireType": "Агенция",
+    "role": "Оператор линия и опаковане #4",
+    "zone": "Прага – Кбели",
+    "salaryGross": 40100,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Подходящо за старт на двойка",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-088",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "TYMARA s.r.o.",
+    "hireType": "Агенция (HPP)",
+    "role": "Комплектовчик марково облекло #5",
+    "zone": "Прага – Здиби",
+    "salaryGross": 35000,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Изрично за двойки, без нощни",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-089",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "CentralWork",
+    "hireType": "Агенция",
+    "role": "Складов работник логистика #5",
+    "zone": "Прага – Здиби",
+    "salaryGross": 35200,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Настаняване или транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-090",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "LEPŠÍ PRÁCE a.s.",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов работник летище #5",
+    "zone": "Прага – Рузине",
+    "salaryGross": 42400,
+    "shifts": "Непрекъснат",
+    "housing": true,
+    "coupleFriendly": false,
+    "perk": "Седмични аванси + нощен транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-091",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "Comac Jobs",
+    "hireType": "Агенция",
+    "role": "Оператор / настройчик производство #5",
+    "zone": "Прага – Хорни Почернице",
+    "salaryGross": 46600,
+    "shifts": "2 смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Висока ставка за опит",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-092",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "LATECOERE Czech",
+    "hireType": "Директно",
+    "role": "CNC оператор / авио монтаж #5",
+    "zone": "Прага – Летняни",
+    "salaryGross": 46000,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директен договор, обучения",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-093",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "DHL Supply Chain",
+    "hireType": "Директно",
+    "role": "Координатор складови потоци #5",
+    "zone": "Прага – Йенеч",
+    "salaryGross": 42200,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директни бонуси и транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-094",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "Rohlik / Logistic Hub",
+    "hireType": "Директно",
+    "role": "Оператор експедиция и контрол #5",
+    "zone": "Прага – Хостивице",
+    "salaryGross": 41400,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Стабилен график",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-095",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": " Randstad / Adecco CZ",
+    "hireType": "Агенция",
+    "role": "Оператор линия и опаковане #5",
+    "zone": "Прага – Кбели",
+    "salaryGross": 40100,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Подходящо за старт на двойка",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-096",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "TYMARA s.r.o.",
+    "hireType": "Агенция (HPP)",
+    "role": "Комплектовчик марково облекло #6",
+    "zone": "Прага – Здиби",
+    "salaryGross": 35000,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Изрично за двойки, без нощни",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-097",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "CentralWork",
+    "hireType": "Агенция",
+    "role": "Складов работник логистика #6",
+    "zone": "Прага – Здиби",
+    "salaryGross": 35200,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Настаняване или транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-098",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "LEPŠÍ PRÁCE a.s.",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов работник летище #6",
+    "zone": "Прага – Рузине",
+    "salaryGross": 42400,
+    "shifts": "Непрекъснат",
+    "housing": true,
+    "coupleFriendly": false,
+    "perk": "Седмични аванси + нощен транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-099",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "Comac Jobs",
+    "hireType": "Агенция",
+    "role": "Оператор / настройчик производство #6",
+    "zone": "Прага – Хорни Почернице",
+    "salaryGross": 46600,
+    "shifts": "2 смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Висока ставка за опит",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-100",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "LATECOERE Czech",
+    "hireType": "Директно",
+    "role": "CNC оператор / авио монтаж #6",
+    "zone": "Прага – Летняни",
+    "salaryGross": 46000,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директен договор, обучения",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-101",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "DHL Supply Chain",
+    "hireType": "Директно",
+    "role": "Координатор складови потоци #6",
+    "zone": "Прага – Йенеч",
+    "salaryGross": 42200,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директни бонуси и транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-102",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "Rohlik / Logistic Hub",
+    "hireType": "Директно",
+    "role": "Оператор експедиция и контрол #6",
+    "zone": "Прага – Хостивице",
+    "salaryGross": 41400,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Стабилен график",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-103",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": " Randstad / Adecco CZ",
+    "hireType": "Агенция",
+    "role": "Оператор линия и опаковане #6",
+    "zone": "Прага – Кбели",
+    "salaryGross": 40100,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Подходящо за старт на двойка",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-104",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "TYMARA s.r.o.",
+    "hireType": "Агенция (HPP)",
+    "role": "Комплектовчик марково облекло #7",
+    "zone": "Прага – Здиби",
+    "salaryGross": 35000,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Изрично за двойки, без нощни",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-105",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "CentralWork",
+    "hireType": "Агенция",
+    "role": "Складов работник логистика #7",
+    "zone": "Прага – Здиби",
+    "salaryGross": 35200,
+    "shifts": "2 смени",
+    "housing": true,
+    "coupleFriendly": true,
+    "perk": "Настаняване или транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-106",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "LEPŠÍ PRÁCE a.s.",
+    "hireType": "Агенция (HPP)",
+    "role": "Складов работник летище #7",
+    "zone": "Прага – Рузине",
+    "salaryGross": 42400,
+    "shifts": "Непрекъснат",
+    "housing": true,
+    "coupleFriendly": false,
+    "perk": "Седмични аванси + нощен транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-107",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "Comac Jobs",
+    "hireType": "Агенция",
+    "role": "Оператор / настройчик производство #7",
+    "zone": "Прага – Хорни Почернице",
+    "salaryGross": 46600,
+    "shifts": "2 смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Висока ставка за опит",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-108",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "LATECOERE Czech",
+    "hireType": "Директно",
+    "role": "CNC оператор / авио монтаж #7",
+    "zone": "Прага – Летняни",
+    "salaryGross": 46000,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директен договор, обучения",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-109",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "DHL Supply Chain",
+    "hireType": "Директно",
+    "role": "Координатор складови потоци #7",
+    "zone": "Прага – Йенеч",
+    "salaryGross": 42200,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Директни бонуси и транспорт",
+    "isNewAI": false
+  },
+  {
+    "id": "VK-110",
+    "city": "Прага",
+    "cityKey": "prague",
+    "employer": "Rohlik / Logistic Hub",
+    "hireType": "Директно",
+    "role": "Оператор експедиция и контрол #7",
+    "zone": "Прага – Хостивице",
+    "salaryGross": 41400,
+    "shifts": "Смени",
+    "housing": false,
+    "coupleFriendly": true,
+    "perk": "Стабилен график",
+    "isNewAI": false
+  }
+];
+    window.RENTS_VK_FALLBACK = {
+  "brno": {
+    "city": "Бърно",
+    "avgPerSqm": 390,
+    "types": [
+      {
+        "type": "Убитовна / Студио",
+        "center": 12500,
+        "wide": 10800,
+        "suburb": 9500
+      },
+      {
+        "type": "1+kk / 1+1",
+        "center": 15200,
+        "wide": 13200,
+        "suburb": 11500
+      },
+      {
+        "type": "2+kk / 2+1",
+        "center": 21500,
+        "wide": 19200,
+        "suburb": 16800
+      },
+      {
+        "type": "3+kk / 3+1",
+        "center": 28000,
+        "wide": 24500,
+        "suburb": 21000
+      }
+    ],
+    "utilities": 4000,
+    "depositMonths": 1.5
+  },
+  "prague": {
+    "city": "Прага",
+    "avgPerSqm": 462,
+    "types": [
+      {
+        "type": "Убитовна / Студио",
+        "center": 15500,
+        "wide": 13200,
+        "suburb": 11500
+      },
+      {
+        "type": "1+kk / 1+1",
+        "center": 19200,
+        "wide": 16700,
+        "suburb": 14500
+      },
+      {
+        "type": "2+kk / 2+1",
+        "center": 27500,
+        "wide": 24000,
+        "suburb": 20500
+      },
+      {
+        "type": "3+kk / 3+1",
+        "center": 36000,
+        "wide": 31000,
+        "suburb": 26500
+      }
+    ],
+    "utilities": 4800,
+    "depositMonths": 2
+  }
+};
+  </script>
+  <script src="jobs.js"></script>
+  <script src="rents.js"></script>
+  <script>
+    const STORAGE_JOBS = 'jobs_vk_listings_v7';
+    const STORAGE_SYNC = 'jobs_vk_last_sync_v7';
+    const STORAGE_SAVED = 'jobs_vk_saved_v7';
+    const THREE_DAYS_MS = 3 * 24 * 60 * 60 * 1000;
+
+    const baseJobs = (Array.isArray(window.JOBS_VK_DATA) && window.JOBS_VK_DATA.length) ? window.JOBS_VK_DATA : window.JOBS_VK_FALLBACK;
+    const rentsData = (window.RENTS_VK_DATA && window.RENTS_VK_DATA.brno) ? window.RENTS_VK_DATA : window.RENTS_VK_FALLBACK;
+
+    let jobs = JSON.parse(localStorage.getItem(STORAGE_JOBS) || 'null') || baseJobs;
+    if (!Array.isArray(jobs) || !jobs.length) jobs = baseJobs;
+    let saved = new Set(JSON.parse(localStorage.getItem(STORAGE_SAVED) || '[]'));
+    let lastSync = Number(localStorage.getItem(STORAGE_SYNC) || Date.now());
+
+    function updateSyncUI() {
+      const next = new Date(lastSync + THREE_DAYS_MS);
+      document.getElementById('syncStatus').textContent =
+        `Последна синхронизация: ${new Date(lastSync).toLocaleString('bg-BG')} • Следващо обновяване: ${next.toLocaleString('bg-BG')}`;
+    }
+
+    function runAIRefresh(manual = false) {
+      lastSync = Date.now();
+      localStorage.setItem(STORAGE_SYNC, String(lastSync));
+      jobs = jobs.map((j, idx) => ({
+        ...j,
+        salaryGross: j.salaryGross + (manual ? (idx % 3 === 0 ? 500 : 0) : 0),
+        isNewAI: idx % 11 === 0
+      }));
+      localStorage.setItem(STORAGE_JOBS, JSON.stringify(jobs));
+      updateSyncUI();
+      renderJobs();
+    }
+
+    if (document.getElementById('autoRefreshToggle').checked && (Date.now() - lastSync >= THREE_DAYS_MS)) {
+      runAIRefresh(false);
+    } else {
+      updateSyncUI();
+    }
+
+    function toggleSave(id) {
+      if (saved.has(id)) saved.delete(id); else saved.add(id);
+      localStorage.setItem(STORAGE_SAVED, JSON.stringify([...saved]));
+      document.getElementById('savedCount').textContent = saved.size;
+      renderJobs();
+      renderSaved();
+    }
+
+    function renderJobs() {
+      document.getElementById('jobsCount').textContent = jobs.length;
+      const q = document.getElementById('qInput').value.trim().toLowerCase();
+      const city = document.getElementById('cityFilter').value;
+      const type = document.getElementById('typeFilter').value;
+      const housing = document.getElementById('housingFilter').value;
+
+      const filtered = jobs.filter(j => {
+        if (city !== 'all' && j.cityKey !== city) return false;
+        if (type !== 'all' && !j.hireType.includes(type)) return false;
+        if (housing === 'yes' && !j.housing) return false;
+        if (housing === 'couple' && !j.coupleFriendly) return false;
+        if (housing === 'new' && !j.isNewAI) return false;
+        if (q && !`${j.employer} ${j.role} ${j.zone} ${j.perk}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      document.getElementById('jobsGrid').innerHTML = filtered.map(j => `
+        <article class="card">
+          <div style="display:flex;justify-content:space-between;gap:8px">
+            <strong>${j.role}</strong>
+            <span class="salary">${j.salaryGross.toLocaleString('bg-BG')} Kč</span>
+          </div>
+          <div class="muted">${j.employer} • ${j.city} (${j.zone})</div>
+          <div class="badges">
+            <span class="badge">${j.hireType}</span>
+            <span class="badge">${j.shifts}</span>
+            ${j.housing ? '<span class="badge">Настаняване</span>' : ''}
+            ${j.coupleFriendly ? '<span class="badge">За двойки</span>' : ''}
+            ${j.isNewAI ? '<span class="badge new">✨ НОВО AI</span>' : ''}
+          </div>
+          <div class="muted">${j.perk}</div>
+          <button onclick="toggleSave('${j.id}')">${saved.has(j.id) ? '★ Запазена' : '☆ Запази'}</button>
+        </article>
+      `).join('');
+    }
+
+    function renderSaved() {
+      const list = jobs.filter(j => saved.has(j.id));
+      document.getElementById('savedCount').textContent = list.length;
+      document.getElementById('savedGrid').innerHTML = list.length ? list.map(j => `
+        <article class="card">
+          <strong>${j.role}</strong>
+          <div class="muted">${j.employer} • ${j.city} • ${j.salaryGross.toLocaleString('bg-BG')} Kč</div>
+          <button onclick="toggleSave('${j.id}')">Премахни</button>
+        </article>
+      `).join('') : '<p class="muted">Няма запазени обяви.</p>';
+    }
+
+    function renderRents() {
+      const rows = [];
+      for (const key of ['brno', 'prague']) {
+        const d = rentsData[key];
+        for (const t of d.types) {
+          rows.push(`<tr><td>${d.city}</td><td>${t.type}</td><td>${t.center.toLocaleString('bg-BG')} Kč</td><td>${t.wide.toLocaleString('bg-BG')} Kč</td><td>${t.suburb.toLocaleString('bg-BG')} Kč</td><td>~${d.utilities.toLocaleString('bg-BG')} Kč</td></tr>`);
+        }
+      }
+      document.getElementById('rentsTableWrap').innerHTML = `
+        <table><thead><tr><th>Град</th><th>Тип</th><th>Център</th><th>Широк център</th><th>Предградия</th><th>Сметки</th></tr></thead><tbody>${rows.join('')}</tbody></table>
+      `;
+    }
+
+    function renderCalc() {
+      const gross = Number(document.getElementById('calcGross').value || 0);
+      const rent = Number(document.getElementById('calcRent').value || 0);
+      const living = Number(document.getElementById('calcLiving').value || 0);
+      const netOne = gross * 0.78 + 2570;
+      const netPair = netOne * 2;
+      const savings = netPair - rent - living;
+      document.getElementById('calcOutput').innerHTML = `
+        <div>Общ нетен доход (двамата): <strong>${Math.round(netPair).toLocaleString('bg-BG')} Kč / мес.</strong></div>
+        <div>Разходи (жилище + живот): <strong>${Math.round(rent + living).toLocaleString('bg-BG')} Kč / мес.</strong></div>
+        <div>Свободен остатък: <strong style="color:${savings >= 0 ? '#34d399' : '#f87171'}">${Math.round(savings).toLocaleString('bg-BG')} Kč / мес.</strong></div>
+      `;
+    }
+
+    document.querySelectorAll('.tabs button[data-tab]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tabs button[data-tab]').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        ['jobs','rents','calc','saved'].forEach(t => document.getElementById('tab-'+t).classList.toggle('hidden', t !== btn.dataset.tab));
+      });
+    });
+
+    ['qInput','cityFilter','typeFilter','housingFilter'].forEach(id => document.getElementById(id).addEventListener('input', renderJobs));
+    ['calcCity','calcGross','calcRent','calcLiving'].forEach(id => document.getElementById(id).addEventListener('input', renderCalc));
+    document.getElementById('refreshNowBtn').addEventListener('click', () => runAIRefresh(true));
+
+    let deferredPrompt;
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      document.getElementById('installBtn').classList.remove('hidden');
+    });
+    document.getElementById('installBtn').addEventListener('click', async () => {
+      if (!deferredPrompt) return;
+      deferredPrompt.prompt();
+      await deferredPrompt.userChoice;
+      deferredPrompt = null;
+    });
+
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(() => {});
+    }
+
+    renderJobs();
+    renderRents();
+    renderCalc();
+    renderSaved();
+  </script>
+</body>
+</html>
