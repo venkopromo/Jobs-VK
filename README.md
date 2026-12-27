@@ -1,12 +1,10 @@
-# Jobs VK – GitHub Pages PWA (без папки / плоска структура)
+# Jobs VK – GitHub Pages PWA (Лилава версия, без папки)
 
-Всички файлове са директно на едно ниво – без `icons/` и без `data/` подпапки. Просто разархивирай и качи всичко директно в репозиторито:
+Всички файлове са директно на едно ниво – без подпапки:
 
-- `index.html`
-- `manifest.json`
-- `sw.js`
-- `icon-192.png`
-- `icon-512.png`
-- `jobs.js`
-- `rents.js`
-- `README.md`
+- `index.html` – приложението с лилава тема и вградена base64 икона
+- `manifest.json` – PWA манифест
+- `sw.js` – Service Worker (`jobs-vk-purple-v8`)
+- `icon-192.png` и `icon-512.png` – лилави икони (щит с куфарче)
+- `jobs.js` – 110 обяви (55 Бърно + 55 Прага)
+- `rents.js` – ориентировъчни наеми

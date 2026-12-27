@@ -1,4 +1,4 @@
-const CACHE_NAME = 'jobs-vk-v7-flat';
+const CACHE_NAME = 'jobs-vk-purple-v8';
 const ASSETS = [
   './',
   './index.html',
