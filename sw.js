@@ -1,10 +1,10 @@
-const CACHE_NAME = 'jobs-vk-purple-v8';
+const CACHE_NAME = 'jobs-vk-purple-v9';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './icon-192.png',
-  './icon-512.png',
+  './icon-192-purple.png',
+  './icon-512-purple.png',
   './jobs.js',
   './rents.js'
 ];
